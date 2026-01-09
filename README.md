@@ -1,11 +1,26 @@
-<div align="center">
+# WanderLuxe Sri Lanka - AI Heritage Guide 2025
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+WanderLuxe is a high-performance, mobile-responsive web application designed to showcase Sri Lanka's heritage using cutting-edge AI technology.
 
-  <h1>Built with AI Studio</h2>
+## 🚀 Features
+- **AI Heritage Intelligence**: Powered by Google Gemini API for real-time travel insights.
+- **Voice Concierge**: Interactive voice-based travel guide using Gemini Live API.
+- **Strategic Toolkit**: Includes AI Packing List generator, Currency Intel, and Health Guard.
+- **Sovereign Archive**: Over 1,000 indexed articles on local and global travel nodes.
+- **Dynamic Gallery**: Visual collection of 1,000+ heritage assets.
+- **SEO Optimized**: Built with high-CPC keywords and structured data for maximum visibility.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🛠️ Tech Stack
+- **Frontend**: React (v19), Tailwind CSS
+- **AI Engine**: @google/genai (Gemini 3.0 Series)
+- **Icons**: Lucide React
+- **Deployment Ready**: GitHub Pages / Vercel / Netlify compatible
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 📈 SEO & AdSense
+The project is pre-configured with:
+- Structured JSON-LD for Travel Agencies.
+- Meta tags optimized for 2025 travel trends.
+- Strategic AdUnit placements for high revenue performance.
 
-</div>
+## 📝 License
+Proprietary Intelligence Grid - WanderLuxe Bureau.
