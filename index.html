@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6366f1">
+  <link rel="manifest" href="metadata.json">
+  
+  <!-- Primary Meta Tags -->
+  <title>WanderLuxe | Sri Lanka's Elite AI Travel Intelligence 2026</title>
+  <meta name="title" content="WanderLuxe | Sri Lanka's Elite AI Travel Intelligence 2026">
+  <meta name="description" content="Explore Sri Lanka with the world's first AI-driven heritage guide. Real-time satellite weather, safety protocols, and strategic luxury travel planning for 2026.">
+  <meta name="keywords" content="Sri Lanka travel 2026, AI travel guide, Sigiriya luxury, Ella tourism, Galle heritage, travel insurance Sri Lanka, budget intelligence, Ceylon luxury">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://wanderluxe.com/">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;700;900&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --primary: #6366f1;
+      --secondary: #0ea5e9;
+      --background: #f8fafc;
+      --foreground: #0f172a;
+    }
+
+    .dark {
+      --background: #020617;
+      --foreground: #f1f5f9;
+    }
+
+    * {
+      transition: all 0.5s cubic-bezier(0.2, 1, 0.3, 1);
+      font-display: swap;
+    }
+
+    @media (pointer: fine) {
+      * { cursor: none !important; }
+      #custom-cursor { position: fixed; width: 6px; height: 6px; background: #6366f1; border-radius: 50%; pointer-events: none; z-index: 9999; }
+      #custom-cursor-follower { position: fixed; width: 44px; height: 44px; border: 1px solid rgba(99, 102, 241, 0.5); border-radius: 50%; pointer-events: none; z-index: 9998; background: rgba(99, 102, 241, 0.03); }
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Sinhala', sans-serif;
+      scroll-behavior: smooth;
+      background-color: var(--background);
+      color: var(--foreground);
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    .glass { 
+      background: rgba(255, 255, 255, 0.7); 
+      backdrop-filter: blur(40px); 
+      -webkit-backdrop-filter: blur(40px); 
+      border: 1px solid rgba(255, 255, 255, 0.5); 
+    }
+    .dark .glass { 
+      background: rgba(15, 23, 42, 0.8); 
+      border: 1px solid rgba(255, 255, 255, 0.1); 
+    }
+    
+    .text-gradient { 
+      background: linear-gradient(135deg, #6366f1 0%, #0ea5e9 100%); 
+      -webkit-background-clip: text; 
+      -webkit-text-fill-color: transparent; 
+    }
+    .si-text { 
+      font-family: 'Noto Sans Sinhala', sans-serif; 
+      font-weight: 700; 
+    }
+
+    /* Better mobile typography */
+    @media (max-width: 640px) {
+      h1 { font-size: 3rem !important; line-height: 1 !important; }
+      h2 { font-size: 2.25rem !important; }
+      .glass { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+    }
+
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .animate-marquee { animation: marquee 40s linear infinite; }
+  </style>
+
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "@google/genai": "https://esm.sh/@google/genai@1.34.0",
+    "lucide-react": "https://esm.sh/lucide-react@0.460.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+<body>
+  <div id="custom-cursor"></div>
+  <div id="custom-cursor-follower"></div>
+  <div id="root"></div>
+
+  <script>
+    const cursor = document.getElementById('custom-cursor');
+    const follower = document.getElementById('custom-cursor-follower');
+    if (!('ontouchstart' in window) && cursor && follower) {
+      document.addEventListener('mousemove', (e) => {
+        window.requestAnimationFrame(() => {
+          cursor.style.transform = `translate(${e.clientX - 3}px, ${e.clientY - 3}px)`;
+          follower.style.transform = `translate(${e.clientX - 22}px, ${e.clientY - 22}px)`;
+        });
+      }, { passive: true });
+    }
+  </script>
+  <!-- React App Entry Point -->
+  <script type="module" src="index.tsx"></script>
+</body>
+</html>
